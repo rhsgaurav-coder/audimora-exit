@@ -1,0 +1,449 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https:; base-uri 'none'; form-action 'none'"><title>Audimora Cloud • Employee exits</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7fc;color:#122d53;font:15px Calibri,"Segoe UI",sans-serif}header{background:white;border-bottom:1px solid #dae4f0}main,nav{width:min(1140px,94%);margin:auto}nav,.row,.line,.brand{display:flex;align-items:center;gap:12px}.line{justify-content:space-between;flex-wrap:wrap}nav{height:74px;gap:24px}.brand{font:bold 23px "Segoe UI",sans-serif;letter-spacing:-1px;margin-right:24px}svg{width:37px}nav span{margin-left:auto;font-weight:600}button,input,select{font:inherit;color:inherit;border:1px solid #cedbeb;background:white;border-radius:9px;padding:10px 12px;min-width:0}button{font-weight:600;cursor:pointer;color:#1954ad}button:hover{background:#eaf2ff}nav button{height:100%;border:none;border-radius:0;border-bottom:3px solid transparent;color:#637591}nav button.on{border-color:#1767ec;color:#115acf}main{padding:30px 0}h1,h2,p{margin:0}h1{font-size:32px;letter-spacing:-.8px}h2{font-size:19px}p,small{color:#617592;line-height:1.5}small{font-size:13px}.layout{display:grid;grid-template-columns:1.8fr 1fr;gap:22px;margin-top:22px;align-items:start}article,.hero{background:white;border:1px solid #dce6f3;border-radius:17px;padding:24px;box-shadow:0 5px 20px #19488606}article+article,.hero+article{margin-top:16px}.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:18px}label{display:grid;gap:7px;font-size:14px;font-weight:600;color:#38506e;grid-column:span 2;min-width:0}label.half{grid-column:span 3}input,select{width:100%;font-weight:400;font-size:15px;color:#102d51}input:focus,select:focus{outline:2px solid #81b2ff}h2 b,.badge{display:inline-block;background:#ebf3ff;color:#115dd5;padding:5px 9px;border-radius:8px;font-size:14px;margin-right:7px}hr{border:none;border-top:1px solid #e5edf6;margin:23px 0}summary{color:#205aa4;cursor:pointer;font-weight:600}details{margin:20px 0}details p{margin-top:10px}.primary{background:#1362df;color:white;border-color:#1362df}.primary:hover{background:#104eb3}.hero{background:repeating-radial-gradient(circle at 114% -10%,transparent 0 16px,#ffffff12 17px 18px),linear-gradient(120deg,#102e66,#1465d9);color:white;border:none}.hero small,.hero p{color:#dbeaff}.hero strong{display:block;font-size:36px;margin:7px 0}.hero .line{border-top:1px solid #ffffff40;margin-top:20px;padding-top:16px}.hero b{display:block;font-size:20px}.item{padding:14px 0;border-bottom:1px solid #e6edf6}.item b{font-size:17px}.note{background:#eef5ff;padding:13px;border-radius:10px;color:#275998;margin-top:16px;line-height:1.45}footer{margin:20px 0;color:#657996;text-align:center;font-size:13px}#msg{color:#1253a7;font-weight:bold;margin-top:12px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:left;padding:13px 9px;border-bottom:1px solid #dae4f0}th{color:#536987;font-size:14px}#paper{display:none}[hidden]{display:none!important}#search{max-width:350px}.tools{margin:20px 0;flex-wrap:wrap}#answer{margin-top:12px}#ask{margin-top:10px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}nav span{display:none}nav{gap:5px}.brand{margin-right:auto;font-size:19px}nav button{padding:6px}article{padding:17px}}
+@media(max-width:570px){label,label.half{grid-column:span 6}nav{font-size:13px}.brand{gap:4px}svg{width:28px}h1{font-size:27px}.grid{gap:12px}.line{gap:9px}.row{gap:6px}}
+@media print{header,main{display:none}body{background:white;color:black}#paper{display:block;padding:8mm}td,th{white-space:normal;padding:8px}h1{margin:16px 0}}
+.downloads button{display:block;width:100%;margin:9px 0}#out{color:#114b95;font-weight:bold;margin:10px 0}button:disabled{background:#f0f3f7;color:#657892;border-color:#dfe6ee;cursor:not-allowed}#loginResult,#mailNote{font-weight:600;line-height:1.45;color:#254b7a}</style>
+<style>
+#gate{min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 10% 8%,#d1e6ff,transparent 57%),#f3f7ff;padding:18px}
+#gateform{width:min(460px,95vw);padding:34px;background:white;border:1px solid #dde8f8;border-radius:21px;box-shadow:0 15px 60px #12449313}
+#gateform label{margin-top:17px}#gateform h1{margin:26px 0 6px;font-size:28px}#gateform button{width:100%;margin:22px 0 13px}#progress{color:#22589d}
+</style>
+<section id=gate><form id=gateform>
+<div class=brand><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#165eda"/><path fill="white" d="M5 31L17 9H23L35 31H28L20 16L12 31Z"/><path fill="#95d5ff" d="M16 29L20 22L24 29Z"/></svg>Audimora</div>
+<h1>Employee exit portal</h1><p>Reliable HR Solutions &nbsp; · &nbsp; HR &amp; Operations</p>
+<label>Private service URL<input id=endpoint required type=url placeholder="https://your-service.onrender.com"></label>
+<label>HR access key<input id=access type=password required autocomplete=current-password placeholder="Separate portal key"></label>
+<label style="display:flex;align-items:center"><input id=remember type=checkbox style="width:auto">Stay signed in for 30 days on this private PC</label>
+<button class=primary id=connect>Open dashboard →</button>
+<p id=progress>Use your HR service address. Zoho and Turso credentials belong only in the server settings.</p>
+</form></section>
+<header hidden><nav><div class=brand><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#165eda"/><path fill="white" d="M5 31L17 9H23L35 31H28L20 16L12 31Z"/><path fill="#95d5ff" d="M16 29L20 22L24 29Z"/></svg>Audimora</div><button id=home class=on>Dashboard</button><button id=reg>Exit register (0)</button><span>Reliable HR Solutions</span><button id=signout>Sign out</button></nav></header>
+<main hidden><section id=dashboard><div class=line><div><h1>Employee exit dashboard · Cloud</h1><p>Enter details once for the settlement sheet and experience & relieving letter.</p></div><button id=fresh>＋ New exit</button></div>
+<div class=layout><article><form id=f autocomplete=off>
+<div class=line><h2><b>01</b> Employee details</h2><small id=mode>New entry</small></div>
+<div class=grid>
+<label>Employee code<input name=code placeholder="RHS code" maxlength=45></label>
+<label style="grid-column:span 4" class=person>Employee name<input name=person required placeholder="Full name" maxlength=110></label>
+<label style="grid-column:span 6">Employee email<input name=email type=email autocomplete=off placeholder="Employee’s personal email address"></label><label>Date of joining<input type=date name=join required></label><label>Resignation date<input type=date name=res required></label><label>Last working date<input type=date name=last required></label></div>
+<div class=grid>
+<label>Designation<input name=position placeholder="Designation"></label><label>Department<input name=dept placeholder="Department"></label><label>Work location<input name=loc placeholder="City / site"></label>
+<label class=half>Client assignment<input name=client placeholder="Client company"></label><label class=half>Letter issue date<input name=issue type=date></label>
+<label>F&amp;F salutation<select name=title><option value="">None</option><option>Mr.</option><option>Ms.</option><option>Mrs.</option><option>Dr.</option></select></label><label style="grid-column:span 4" class=person>Letter reference<input name=ref placeholder="Auto from issue date and code"></label></div>
+<hr><h2><b>02</b> Salary & leave</h2><div class=grid>
+<label>Monthly basic (₹)<input name=basic type=number min=.01 step=.01 required placeholder="0.00"></label>
+<label>Monthly gross (₹)<input name=gross type=number min=.01 step=.01 placeholder="Optional"></label>
+<label>Leave days (+ / −)<input name=leave type=number step=.01 required value=0></label></div>
+<hr><h2><b>03</b> Notice period</h2><div class=grid>
+<label class=half>Required notice<select name=days><option value=30>30 days</option><option value=15>15 days</option></select></label>
+<label class=half>Recovery basis<select name=basis><option value=basic>Basic salary</option><option value=gross selected>Gross salary</option></select></label></div>
+<div class=grid><label class=half>Unserved notice<select name=waive><option value=no>Recover shortfall</option><option value=yes>Waive recovery</option></select></label></div><details><summary>Calculation settings</summary><div class=grid><label class=half>Leave divisor<input name=ld type=number min=1 max=366 required value=26></label><label class=half>Recovery divisor<input name=nd type=number min=1 max=366 required value=31></label><label style="grid-column:span 6">Notice begins<select name=inc><option value=0>Day after resignation</option><option value=1>On resignation date</option></select></label></div><p>Calendar days through the last working date. The dashboard rounds leave and recovery separately. The settlement uses full precision until the final total, as in Excel.</p></details>
+<hr><h2><b>04</b> Full &amp; final settlement</h2><p>Enter monthly allowances and the actual deductions for this pay period. All amounts are in ₹.</p><div class=grid><label>Salary days<input name=paid type=number step=.01 min=0 value="" placeholder="Enter amount"></label><label>Salary divisor<input name=divisor type=number min=1 max=366 value=31></label><label>Overtime hours<input name=ot type=number step=.01 min=0 value="0" placeholder="Enter amount"></label><label>HRA<input name=hra type=number step=.01 min=0 value="0" placeholder="Enter amount"></label><label>CEA<input name=cea type=number step=.01 min=0 value="0" placeholder="Enter amount"></label><label>Other allowance<input name=other type=number step=.01 min=0 value="0" placeholder="Enter amount"></label><label>Conveyance<input name=conv type=number step=.01 min=0 value="0" placeholder="Enter amount"></label><label>Travel allowance<input name=travel type=number step=.01 min=0 value="0" placeholder="Enter amount"></label></div><div class="line note"><span id=rate></span><button type=button id=use>Use as gross</button></div><div class=grid><label>PF<input name=pf type=number step=.01 min=0 value="" placeholder="Enter amount"></label><label>ESI<input name=esi type=number step=.01 min=0 value="" placeholder="Enter amount"></label><label>PT<input name=pt type=number step=.01 min=0 value="" placeholder="Enter amount"></label><label>Shoes & shirt<input name=kit type=number step=.01 min=0 value="" placeholder="Enter amount"></label></div><p>Enter 0 if a deduction does not apply. Overtime rate = gross ÷ 26 ÷ 8 × 2.</p><br><div class=line><button class=primary id=save>Save to register</button><button type=button id=printBtn>Print calculation</button></div><div id=msg role=status></div>
+</form></article>
+<aside><div class=hero><small id=caption>NET ADJUSTMENT</small><strong id=net>—</strong><p>Leave encashment less notice recovery</p><div class=line><div><small>Notice served</small><b id=served>—</b></div><div><small>Shortfall</small><b id=shortfall>—</b></div></div></div>
+<article><h2>Calculation breakdown</h2><div class=item><div class=line>Leave encashment<b id=pay>—</b></div><small id=pformula></small></div><div class=item><div class=line>Notice recovery<b id=recovery>—</b></div><small id=rformula></small></div><div id=hint class=note></div></article>
+<article class=downloads><h2>Employee email</h2><p id=fromAddress></p>
+<button id=verifyMail disabled>Test Zoho login</button>
+<p id=loginResult role=status>Check Zoho without sending mail.</p>
+<button id=selfTest disabled>Send test PDF to myself</button><p id=testResult role=status></p><div class=note style="white-space:pre-line;overflow-wrap:anywhere" id=mailStatus></div>
+<button class=primary id=first disabled>1 · Send full &amp; final PDF</button>
+<label>HR clearance<select id=reason disabled><option>Recovery completed</option><option>No recovery due</option></select></label>
+<label style="margin-top:10px">Receipt reference or clearance note<input id=proof maxlength=160 disabled placeholder="UTR, receipt or HR confirmation"></label>
+<button id=clearance disabled>2 · Confirm clearance</button>
+<button class=primary id=letter disabled>3 · Send experience &amp; relieving PDF</button>
+<div hidden id=uncertain><p>Check Zoho Sent before resolving the last attempt.</p><button id=verified>Confirmed sent</button><button id=retry>Confirmed unsent · Allow retry</button></div>
+<p id=mailNote role=status></p><small>Only the selected PDF is emailed. The signature option below applies to the letter.</small></article><article class=downloads><h2>RHS documents</h2><p>Original company letterhead</p><div class=note id=balance></div>
+<label style="display:flex;align-items:center;margin:15px 0"><input id=signed type=checkbox style="width:auto"> Include the original signature and stamp on the experience letter</label>
+<button data-doc=exp>Experience &amp; relieving · PDF</button><button data-doc=fnf>Full &amp; final · PDF</button><button data-doc=excel>Full &amp; final · Excel</button><button data-doc=all class=primary>Download all · ZIP</button><p id=out role=status></p><small>Use the signature only with authorisation. Keep this portal private.</small></article><article><h2>Exit assistant</h2><p>Ask about leave, recovery, net amount or the full notice date.</p><div class=row><input id=ask aria-label="Ask about this exit" placeholder="When does notice end?"><button id=go>Ask</button></div><p id=answer aria-live=polite></p></article>
+</aside></div></section>
+<section id=register hidden><div class=line><h1>Exit register</h1><button class=primary id=add>＋ New exit</button></div><div class="row tools"><input id=search placeholder="Search by code or name" aria-label=Search><input type=month id=month style="max-width:190px" aria-label="Last working month"><button id=clear>Clear filters</button><button id=exportBtn>Export CSV</button></div><article><h2 id=count></h2><div class=scroll><table><thead><tr><th>Employee</th><th>Last working day</th><th>Shortfall</th><th>Leave pay</th><th>Recovery</th><th>Net (₹)</th><th>Email status</th><th>Actions</th></tr></thead><tbody id=list></tbody></table></div><p id=empty></p></article></section>
+<footer>RELIABLE HR SOLUTIONS &nbsp; · &nbsp; HR & Operations &nbsp; · &nbsp; Turso cloud register · Sign out on shared computers. Export regularly and protect salary data.</footer></main><div id=paper></div>
+<style>@media(max-width:570px){.person{grid-column:span 6!important}}</style>
+<script>
+const $=s=>document.getElementById(s),form=$('f'),e=form.elements,put=(id,t)=>$(id).textContent=t,key='rhs.exit.v1',money=x=>'₹'+Math.abs(x/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}),date=s=>new Date(s).toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'}),day=86400000
+let records=[],editing=null,dirty=false,storageOK=true
+
+function calc(a){
+let served=(Date.parse(a.last)-Date.parse(a.res))/day + +a.inc,short=Math.max(0,a.days-served),end=Date.parse(a.res)+(a.days-a.inc)*day
+let pay=Math.sign(+a.leave)*Math.round(Math.round(a.basic*100)*Math.round(Math.abs(a.leave)*100)/(100*a.ld)),rec=a.waive=='yes'?0:Math.round(Math.round(a[a.basis]*100)*short/a.nd)
+return {served,short,end,pay,rec,net:pay-rec}}
+function read(){
+let a=Object.fromEntries(new FormData(form))
+a.code=a.code.trim();a.person=a.person.trim()
+return a}
+function update(){put('mailNote','');paintMail();
+let a=read();refreshDocs(a)
+e.gross.required=a.basis=='gross';e.gross.placeholder=e.gross.required?'Required':'Optional'
+let error=!a.person?'Enter the employee name.':a.join&&a.res&&a.join>a.res?'Resignation precedes joining.':a.res&&a.last&&a.last<a.res?'Last working date precedes resignation.':a.gross&&+a.gross<+a.basic?'Gross must be at least basic salary.':''
+let valid=!error&&form.matches(':valid'),c=calc(a),dates=a.res&&a.last&&c.served>=0&&a.last>=a.res
+put('served',dates?c.served+' days':'—');put('shortfall',dates?c.short+' days':'—')
+put('caption',!valid||!c.net?'NET ADJUSTMENT':c.net>0?'PAYABLE TO EMPLOYEE':'RECOVERABLE FROM EMPLOYEE')
+for(let [id,x] of [['pay',c.pay],['recovery',c.rec],['net',c.net]])put(id,valid?(id=='pay'&&x<0?'−':'')+money(x):'—')
+put('pformula','Basic ÷ '+a.ld+' × '+(a.leave||0)+' leave days')
+put('rformula',a.waive=='yes'?'Waived':(a.basis=='basic'?'Basic':'Gross')+' ÷ '+a.nd+' × '+(dates?c.short:'…')+' shortfall days')
+put('hint',error||(!valid?'Complete dates and required salary fields.':'Full notice ends '+date(c.end)+'. '+(a.waive=='yes'?'Notice recovery waived.':c.short?'Recovery applies to '+c.short+' unserved days.':'No notice recovery.'))+' '+(a.inc=='0'?'Counting starts after resignation.':'Resignation day included.'))
+return valid?{a,c}:null}
+form.oninput=()=>{dirty=true;put('msg','');put('answer','');update()}
+$('go').onclick=()=>{let q=$('ask').value.toLowerCase(),r=update();if(!r)return put('answer',$('hint').textContent)
+let {a,c}=r;put('answer',/leave|encash/.test(q)?money(a.basic*100)+' ÷ '+a.ld+' × '+a.leave+' days = '+money(c.pay):/end|when|date|until/.test(q)?'For full notice, the last working day must be '+date(c.end)+' or later.':/net|balance|payable/.test(q)?money(c.pay)+' less '+money(c.rec)+' leaves '+money(c.net)+(c.net<0?' recoverable.':c.net?' payable.':' due.'):/notice|recover|short|served/.test(q)?c.served+' of '+a.days+' days served. Recovery is '+money(c.rec)+' for '+c.short+' days on '+a.basis+' salary.':'Try “How much leave pay?” or “When does notice end?”')}
+$('ask').onkeydown=ev=>{if(ev.key=='Enter')$('go').click()}
+
+function mode(){paintMail();put('mode',editing?'Saved entry':'New entry');put('save',editing?'Update record':'Save to register')}
+form.onsubmit=async ev=>{ev.preventDefault();let r=update();if(!r)return put('msg',$('hint').textContent)
+let a=r.a,id=editing||crypto.randomUUID()
+if(records.some(b=>b.id!=id&&b.last==a.last&&(a.code&&b.code?b.code.toUpperCase()==a.code.toUpperCase():b.person.toUpperCase()==a.person.toUpperCase()&&b.join==a.join)))return put('msg','Duplicate exit. Open the existing register entry.')
+if(await persist([{...a,id},...records.filter(b=>b.id!=id)])){editing=id;dirty=false;mode();put('msg','Saved to Turso.')}}
+function show(reg){$('register').hidden=!reg;$('dashboard').hidden=reg;$('home').classList.toggle('on',!reg);$('reg').classList.toggle('on',reg);scrollTo(0,0)}
+function openEntry(a){if(dirty&&!confirm('Discard unsaved changes?'))return
+form.reset();$('proof').value='';$('reason').selectedIndex=0;$('signed').checked=false;editing=a?.id||null;if(a)for(let k in a)if(k!='id')e[k].value=a[k]
+dirty=false;mode();put('msg','');put('answer','');$('ask').value='';update();show(false)}
+$('home').onclick=()=>show(false);$('reg').onclick=()=>{render();show(true)};$('fresh').onclick=$('add').onclick=()=>openEntry()
+function filtered(){return records.filter(a=>(a.code+' '+a.person).toLowerCase().includes($('search').value.trim().toLowerCase())&&a.last.startsWith($('month').value))}
+function render(){
+let arr=filtered();put('reg','Exit register ('+records.length+')');put('count',arr.length+' employee exits');put('empty',arr.length?'':'No matching exits. Add an exit or clear the filters.');put('list','')
+for(let a of arr){let c=calc(a),tr=$('list').insertRow()
+for(let v of [[a.code,a.person].filter(Boolean).join(' · '),date(a.last),c.short+' days',money(c.pay),money(c.rec),(c.net<0?'−':'')+money(c.net)])tr.insertCell().textContent=v
+let mailCell=tr.insertCell();mailCell.textContent='—';if(a.email&&mailFrom)hash(a).then(k=>mailCell.textContent=stage(logs[k]));let cell=tr.insertCell();for(let name of ['Open','Delete']){let b=document.createElement('button');b.textContent=name;b.onclick=async()=>{if(name=='Open')return openEntry(a)
+if(confirm('Delete the saved exit for '+a.person+'?')&&await persist(records.filter(x=>x.id!=a.id))&&editing==a.id){editing=null;mode();dirty=true;put('msg','Deleted. This form is now unsaved.')}};cell.append(b)}}}
+$('search').oninput=$('month').oninput=render;$('clear').onclick=()=>{$('month').value=$('search').value='';render()}
+function fields(a){let c=calc(a);return {'Employee code':a.code,'Employee name':a.person,'Joining date':a.join,'Resignation date':a.res,'Last working date':a.last,'Monthly basic':a.basic,'Monthly gross':a.gross,'Pending leave':a.leave,'Leave divisor':a.ld,'Leave encashment':(c.pay/100).toFixed(2),'Notice required':a.days,'Include resignation day':+a.inc?'Yes':'No','Notice served':c.served,'Shortfall':c.short,'Recovery basis':a.basis,'Recovery divisor':a.nd,'Notice recovery':(c.rec/100).toFixed(2),'Net adjustment (+ payable / - recoverable)':(c.net/100).toFixed(2)}}
+$('exportBtn').onclick=()=>{let arr=filtered().map(fields);if(!arr.length)return alert('No matching records.')
+let csv=[Object.keys(arr[0]),...arr.map(Object.values)].map(row=>row.map((v,i)=>'"'+(i<2&&/^[=+@-]/.test(v)?"'":"")+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='RHS_Exit_Register.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('printBtn').onclick=()=>{let r=update();if(!form.reportValidity()||!r)return
+$('paper').innerHTML='<b>RELIABLE HR SOLUTIONS</b><h1>Employee exit calculation</h1><p>Amounts in INR · Leave and notice adjustments only</p><table></table><br><br>Prepared by __________________ &nbsp; Verified by __________________'
+for(let [k,v] of Object.entries(fields(r.a))){let tr=$('paper').querySelector('table').insertRow();tr.insertCell().textContent=k;tr.insertCell().textContent=v||'—'}window.print()}
+window.onbeforeunload=ev=>{if(dirty||busy){ev.preventDefault();ev.returnValue=''}}
+
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),utf=s=>new TextEncoder().encode(s)
+function zip(files){
+ let blocks=[],directory=[],offset=0,len=0
+ function num(x,n=4){return Array.from({length:n},(_,i)=>(x>>>(8*i))&255)}
+ function w(n){return num(n,2)}
+ for(let [file,b] of Object.entries(files)){
+ let crc=-1;for(let val of b){crc^=val;for(let i=0;i<8;i++)crc=crc&1?(crc>>>1)^0xedb88320:crc>>>1}
+ let name=utf(file),head=[...w(20),...w(0),...w(0),...w(0),...w(33),...num(~crc),...num(b.length),...num(b.length),...w(name.length),0,0]
+ let entry=new Uint8Array([...num(0x04034b50),...head,...name])
+ let cd=new Uint8Array([...num(0x02014b50),...w(20),...head,...Array(10).fill(0),...num(offset),...name])
+ blocks.push(entry,b);directory.push(cd);offset+=entry.length+b.length;len+=cd.length}
+ return new Blob([...blocks,...directory,new Uint8Array([...num(0x06054b50),0,0,0,0,...w(directory.length),...w(directory.length),...num(len),...num(offset),0,0])],{type:'application/zip'})}
+function pdf(kind,body){
+ let [b,id,size,root,prev]=T[kind],src=bytes(b),obj=id+' 0 obj\n<< /Length '+body.length+' >>\nstream\n'+body+'\nendstream\nendobj\n'
+ return new Blob([src,obj,'xref\n'+id+' 1\n'+String(src.length).padStart(10,'0')+' 00000 n \ntrailer\n<< /Size '+size+' /Root '+root+' 0 R /Prev '+prev+' >>\nstartxref\n'+(src.length+obj.length)+'\n%%EOF\n'],{type:'application/pdf'})}
+const width=(s,size,k)=>[...s].reduce((n,l)=>n+T[k][l.charCodeAt(0)]*size,0)
+function txt(s,x,y,size=12,k='R',max=510,align='left',color='0.07 0.14 0.23'){
+ s=String(s).replace(/[‘’]/g,"'").replace(/[–—]/g,'-').replace(/[“”]/g,'"')
+ if(/[^ -~]/.test(s))throw Error('Use English letters, numbers and standard punctuation in document fields.')
+ let wd=width(s,size,k),scale=Math.min(1,max/(wd||1))
+ if(scale<.52)throw Error('Text too long for the template. Shorten “'+s.slice(0,32)+'…”')
+ x-=Math.min(wd,max)*(align=='right'?1:align=='center'?.5:0)
+ return 'q '+color+' rg BT /'+k+' '+size+' Tf '+(100*scale).toFixed(3)+' Tz '+x.toFixed(3)+' '+(792-y).toFixed(3)+' Td ('+s.replace(/[()\\]/g,'\\$&')+') Tj ET Q\n'}
+function experience(a,signed){
+ let dt=date(a.issue),name=a.person,pos=a.position,dept=a.dept,loc=a.loc,blue='0.04 0.24 0.47',ref=a.ref||'RHS/HR/'+a.issue.replaceAll('-','')+'/'+a.code+'/'+a.issue.slice(2,4)
+ let b=txt('Ref. '+ref+' | Date: '+dt,52,128,10,'R',508,'left','0.28 0.37 0.48')
+ ;['To '+name,'Employee ID: '+a.code,'Position: '+pos,'Department: '+dept,'Location: '+loc].forEach((s,i)=>b+=txt(s,52,144.6+i*17.1))
+ b+=txt('SUBJECT: EXPERIENCE AND RELIEVING LETTER',306,240,12.5,'B',510,'center',blue)+txt('Dear '+name+',',52,266)
+ function paragraph(s,y,n){
+ let lines=[],line='',limit=507
+ for(let word of s.split(' ')){if(line&&width(line+' '+word,12,'R')>limit){lines.push(line);line=''}line+=(line?' ':'')+word}
+ lines.push(line);if(lines.length>n){lines=[];line='';for(let word of s.split(' ')){if(line&&width(line+' '+word,12,'R')>width(s,12,'R')/n+25&&lines.length<n-1){lines.push(line);line=''}line+=(line?' ':'')+word}lines.push(line)}
+ lines.forEach((l,i)=>b+=txt(l,52,y+17*i,12,'R',508))}
+ paragraph('We acknowledge your resignation dated '+date(a.res)+'. RELIABLE HR SOLUTIONS accepted your resignation and relieved you of your duties at the close of work on '+date(a.last)+'. This letter confirms your period of service and the assignment recorded in our employment records.',283,3)
+ b+=txt('EMPLOYMENT RECORD',306,344,12.5,'B',508,'center',blue)
+ ;['Employer','Client assignment','Designation','Department','Work location','Period of service'].forEach((l,i)=>{let y=366.5+i*22.4;b+=txt(l,58,y,12,'B')+txt(['RELIABLE HR SOLUTIONS',a.client,pos,dept,loc,date(a.join)+' to '+date(a.last)][i],232,y,12,'R',329)})
+ paragraph('As '+pos+', you carried out the responsibilities of your position in the '+dept+' department at our '+loc+' work location. We appreciate the contribution you made during your time with us and the support you extended to your colleagues.',504.5,3)
+ paragraph('You may use this letter as proof of your employment and release from RELIABLE HR SOLUTIONS. For verification or corrections, please contact our HR team and quote the reference number and date shown above.',565,3)
+ paragraph('We thank you for your service to RELIABLE HR SOLUTIONS and wish you every success in your future career.',625,2)
+ b+=txt('For RELIABLE HR SOLUTIONS',52,664,11.5,'B',509,'left',blue)+(signed?T.sign:'')+txt('Authorised Signatory',52,728,10.7,'R',500,'left',blue)+txt('Page 1',536,759,8.5)
+ return pdf('exp',b)}
+const sum=arr=>arr.reduce((a,b)=>a+b,0),dotted=s=>s.split('-').reverse().join('.')
+function settlement(a){
+ const c=calc(a),rates=['basic','hra','cea','other','conv','travel'].map(k=>Number(a[k]||0)),gross=sum(rates),earned=rates.map(n=>Math.round(100*n*a.paid/(100*a.divisor))),ot=gross/26/8*2,notice=a.waive=='yes'?0:c.short,rec=a[a.basis]*notice/a.nd,leave=a.basic/a.ld,ds=[+a.pf,+a.esi,+a.pt,rec,+a.kit]
+ let v={F7:a.code,F8:(a.title?a.title+' ':'')+a.person,F9:a.position,F10:a.dept,F11:dotted(a.join),F12:dotted(a.res),F13:dotted(a.last),F14:+a.basic,F15:notice,F16:+a.paid,F17:+a.ot,F18:+a.leave,C27:leave,D27:leave*a.leave,C28:ot,D28:ot*a.ot,C29:gross,D29:sum(earned),G29:sum(ds)}
+ v.G30=v.D29-v.G29+v.D27+v.D28
+ rates.forEach((r,i)=>{v['C'+(20+i)]=r;v['D'+(20+i)]=earned[i]});ds.forEach((d,i)=>v['G'+(20+i)]=d)
+ return v}
+function settlementPDF(v){
+ let b='',black='0 0 0',fmt=(n,d=2)=>n?n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}):'-'
+ function print(s,x,y,k='R',w=173,align='left',color=black){b+=txt(s,x+19,y+88,11.603,k,w,align,color)}
+ for(let i=7;i<=18;i++){let n=v['F'+i];print(i==14?fmt(n):n,i<=10?288:376,120.7+(i-7)*15.26,i==8?'B':'R',174,i<=10?'left':'center',i==15?'1 0 0':black)}
+ for(let [j,x] of [['C',176],['D',264],['G',547]])for(let i of [20,21,22,23,24,25,27,28,29,30]){
+ let n=v[j+i];if(n==null||j=='C'&&i==25&&!n)continue
+ print(fmt(n,j=='G'&&i==20&&Number.isInteger(n)?0:2),x,[320.6,335.8,351.1,366.4,381.6,396.9,0,428.5,445.5,461.5,477.6][i-20],i>=28?'B':j=='C'?'I':'R',j=='C'?59:76,'right')}
+ print('AMOUNT PAYABLE (Earning - Deductions):',287.7,477.6,'B',176)
+ return pdf('fnf',b)}
+function workbook(a,v){
+ let formulas={C20:'F14',C27:'C20/'+a.ld,D27:'C27*F18',C28:'C29/26/8*2',D28:'C28*F17',C29:'SUM(C20:C25)',D29:'SUM(D20:D25)',G23:(a.basis=='gross'?'C29':'C20')+'*F15/'+a.nd,G29:'SUM(G20:G28)',G30:'D29-G29+D27+D28'}
+ for(let i=20;i<=25;i++)formulas['D'+i]='ROUND(C'+i+'/'+a.divisor+'*F16,0)'
+ let escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+ let xml=T.sheet.replace(/<c ([^>]*?)t="inlineStr"><is><t>VAR([A-Z]\d+)<\/t><\/is><\/c>/g,(_,attr,key)=>{let n=v[key];return '<c '+attr+(typeof n=='number'?'t="n">'+(formulas[key]?'<f>'+formulas[key]+'</f>':'')+'<v>'+n+'</v>':'t="inlineStr"><is><t>'+escape(n)+'</t></is>')+'</c>'})
+ let files={'xl/worksheets/sheet1.xml':utf(xml)}
+ for(let k in T.book)files[k]=bytes(T.book[k])
+ return zip(files)}
+const nonempty=(a,keys)=>keys.split(' ').every(k=>String(a[k]??'').trim()!=='')
+function docError(a,kind){
+ if(!nonempty(a,'code person position dept join res last'))return 'Complete the employee code, name, designation, department and all three service dates.'
+ if(a.join>a.res||a.res>a.last)return 'Check the joining, resignation and last working dates.'
+ if(kind=='exp'||kind=='all'){
+ if(!nonempty(a,'client loc issue'))return 'Enter client assignment, work location and letter issue date.'
+ if(a.issue<a.last)return 'The letter confirms release. Choose an issue date on or after the last working date.'}
+ if(kind=='exp')return ''
+ if(!nonempty(a,'basic gross leave paid divisor ot nd ld pf esi pt kit'))return 'Complete salary, leave, payroll days, overtime and deductions. Use 0 where applicable.'
+ if(!form.matches(':valid'))return 'Check the highlighted numbers and dates.'
+ if(+a.paid>+a.divisor)return 'Paid days exceed the salary divisor. Check both entries.'
+ if(Math.abs(settlement(a).C29-a.gross)>.004)return 'Gross differs from the sum of basic and allowances. Check the breakdown or select Use as gross.'
+ return ''}
+function refreshDocs(a){
+ let v=settlement(a),err=docError(a,'fnf')
+ put('rate','Monthly rates total '+money(Math.round(v.C29*100)))
+ put('balance',err||('Full & final '+(v.G30<0?'recoverable ':'payable ')+money(Math.round(Math.abs(v.G30)*100))))
+ put('out','')}
+$('use').onclick=()=>{e.gross.value=settlement(read()).C29.toFixed(2);form.oninput()}
+function download(blob,name){
+ const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=name;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)}
+for(let btn of document.querySelectorAll('[data-doc]'))btn.onclick=async()=>{
+ try{
+ let a=read(),kind=btn.dataset.doc,err=docError(a,kind)
+ if(err){put('out',err);if(kind!='exp')form.reportValidity();return}
+ for(let k of ['position','dept','loc','client','ref'])a[k]=(a[k]||'').trim()
+ let prefix=a.code.replace(/[^a-z0-9_-]/gi,'_')+'_',files={},v=settlement(a)
+ if(kind=='all'||kind=='exp')files[prefix+'Experience_Letter.pdf']=experience(a,$('signed').checked)
+ if(kind=='all'||kind=='fnf')files[prefix+'Full_and_Final.pdf']=settlementPDF(v)
+ if(kind=='all'||kind=='excel')files[prefix+'Full_and_Final.xlsx']=workbook(a,v)
+ if(kind=='all'){let items={};for(let k in files)items[k]=new Uint8Array(await files[k].arrayBuffer());download(zip(items),prefix+'Exit_Documents.zip')}
+ else download(Object.values(files)[0],Object.keys(files)[0])
+ put('out','Download prepared for '+a.person+'.')
+ }catch(err){put('out',err.message)}}
+
+let logs={},mailFrom='',busy=false,activeKey='',rev=0
+function canonical(a){return JSON.stringify([a.code,a.person,a.email,a.join,a.res,a.last,settlement(a)])}
+async function hash(a){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',utf(canonical(a)))),b=>b.toString(16).padStart(2,'0')).join('')}
+function stage(s){return !s?'Not sent':s.pending?'Check Sent folder':s.letter?'Letter sent':s.clear?'Cleared':s.first?'Awaiting clearance':'Not sent'}
+async function paintMail(){
+ const seq=++rev,a=read()
+ activeKey=''
+ for(let id of ['first','clearance','letter','verified','retry'])$(id).disabled=true
+ if(busy)return
+ $('uncertain').hidden=true
+ put('mailStatus','')
+ if(!mailFrom)return put('mailStatus','Sign in to connect to the cloud.')
+ if(!editing||dirty)return put('mailStatus','Save this exit to enable sending. Changes to the settlement or recipient require a new F&F email.')
+ if(!a.email||!e.email.validity.valid)return put('mailStatus','Enter and save the employee email address.')
+ let err=docError(a,'fnf')
+ if(err)return put('mailStatus',err)
+ const k=await hash(a)
+ if(seq!==rev)return
+ const s=logs[k]||{},v=settlement(a),net=Math.round(v.G30*100)
+ activeKey=k
+ const when=x=>new Date(x).toLocaleString('en-IN')
+ put('mailStatus',[stage(s),s.first?'F&F submitted '+when(s.first):'',s.clear?s.reason+' · '+s.ref+' · '+when(s.clear):'',s.letter?'Letter submitted '+when(s.letter):'',net<0?'Outstanding on sheet '+money(net):'Net on sheet '+money(net)].filter(Boolean).join('\n'))
+ $('uncertain').hidden=!s.pending
+ if(s.pending){$('verified').disabled=$('retry').disabled=false;return}
+ $('first').disabled=!!s.first
+ $('reason').options[1].disabled=net<0
+ if(net<0)$('reason').value='Recovery completed'
+ $('reason').disabled=$('proof').disabled=!s.first||!!s.clear
+ $('clearance').disabled=!s.first||!!s.clear
+ $('letter').disabled=!s.clear||!!s.letter
+}
+async function refreshLog(){
+ let state=await api({op:'status'})
+ mailFrom=state.sender;logs=state.log
+ put('fromAddress','From '+mailFrom);$('verifyMail').disabled=false;$('selfTest').disabled=false
+ render()
+}
+function as64(blob){return new Promise((resolve,reject)=>{let reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=reject;reader.readAsDataURL(blob)})}
+async function action(op,result){
+ if(busy||!activeKey||dirty||!editing)return
+ const a=read(),k=activeKey,proof=$('proof').value.trim(),reason=$('reason').value,signed=$('signed').checked
+ let req={op,key:k},message
+ if(op=='clear'){
+ if(proof.length<2)return put('mailNote','Enter a receipt number or clearance note.')
+ Object.assign(req,{reason,ref:proof});message='Confirm '+reason+' for '+a.person+'? This unlocks the letter without sending it.'
+ }else if(op=='resolve'){
+ req.result=result;message='Have you checked Zoho Sent and verified this email was '+(result=='sent'?'sent':'not sent')+'?'
+ }else{
+ let err=docError(a,op=='first'?'fnf':'exp')
+ if(err)return put('mailNote',err)
+ message='Send '+(op=='first'?'Full & Final Settlement Sheet':'Experience and Relieving Letter '+(signed?'with signature and stamp':'without signature'))+' PDF now?\n\n'+a.person+' · '+a.code+'\nTo '+a.email+'\nFrom '+mailFrom
+ }
+ if(!confirm(message))return
+ busy=true;paintMail();put('mailNote','Processing…')
+ document.querySelector('main').inert=true;document.querySelector('nav').inert=true
+ try{
+ if(await hash(a)!==k)throw Error('Reopen the saved record before continuing.')
+ if(op=='first'||op=='letter'){
+ const v=settlement(a)
+ Object.assign(req,{name:a.person,code:a.code,to:a.email,net:Math.round(v.G30*100),pdf:await as64(op=='first'?settlementPDF(v):experience(a,signed))})}
+ logs[k]=await api(req);render()
+ put('mailNote',op=='clear'?'HR clearance recorded.':op=='resolve'?'Mail status updated.':'Accepted by the outgoing mail server. Check for bounces.')
+ $('proof').value=''
+ }catch(err){put('mailNote',err.message);try{await refreshLog()}catch{mailFrom=''}}
+ finally{busy=false;document.querySelector('main').inert=false;document.querySelector('nav').inert=false;paintMail()}
+}
+$('first').onclick=()=>action('first')
+$('clearance').onclick=()=>action('clear')
+$('letter').onclick=()=>action('letter')
+$('verified').onclick=()=>action('resolve','sent')
+$('retry').onclick=()=>action('resolve','unsent')
+$('selfTest').onclick=async()=>{
+ if(busy||!mailFrom||!confirm('Send a sample PDF to '+mailFrom+' only? No employee details will be included.'))return
+ $('selfTest').disabled=true;put('testResult','Submitting sample…')
+ try{put('testResult',(await api({op:'sample'})).message)}
+ catch(err){put('testResult',err.message)}
+ finally{$('selfTest').disabled=false}
+}
+$('verifyMail').onclick=async()=>{
+ if(busy)return
+ $('verifyMail').disabled=true
+ put('loginResult','Checking secure connection and login…')
+ try{put('loginResult',(await api({op:'test'})).message)}
+ catch(err){put('loginResult',err.message)}
+ finally{$('verifyMail').disabled=false}
+}
+let cloud='',session='',versions={},T=null
+const storeKey='rhs.cloud.'+location.pathname
+function logout(){
+ localStorage.removeItem(storeKey+'.session');sessionStorage.removeItem(storeKey+'.session');dirty=false;location.reload()
+}
+$('signout').onclick=()=>{if(!dirty||confirm('Sign out and discard unsaved changes?'))logout()}
+async function api(payload){
+ let response
+ try{response=await fetch(cloud+'/api',{method:'POST',headers:{'Content-Type':'application/json',...(session?{'Authorization':'Bearer '+session}:{})},body:JSON.stringify(payload),redirect:'error',credentials:'omit'})}
+ catch{throw Error('Cannot reach the cloud service. Check its HTTPS address, connection and allowed GitHub Pages origin.')}
+ const result=await response.json().catch(()=>({error:'Unexpected service response.'}))
+ if(!response.ok||result.error)throw Error(result.error||'Request failed.')
+ return result
+}
+async function persist(next){
+ const removed=next.length<records.length
+ const a=removed?records.find(x=>!next.some(y=>y.id===x.id)):next[0]
+ document.querySelector('main').inert=true;document.querySelector('nav').inert=true
+ try{
+ let reply=await api({op:removed?'delete':'store',id:a.id,record:a,rev:versions[a.id]||0})
+ versions[a.id]=reply.rev;records=next;render();return true
+ }catch(err){alert(err.message);return false}
+ finally{document.querySelector('main').inert=false;document.querySelector('nav').inert=false}
+}
+async function enter(saved=false){
+ $('connect').disabled=true;put('progress','Connecting to your private service…')
+ try{
+ let url=new URL($('endpoint').value.trim())
+ if(url.protocol!=='https:'||url.pathname!=='/'||url.search||url.hash||url.username||url.password)throw Error('Enter the HTTPS service URL without a path.')
+ cloud=url.origin
+ if(!saved){
+ session=''
+ const login=await api({op:'login',access:$('access').value.trim(),remember:$('remember').checked})
+ session=login.token;$('access').value=''
+ localStorage.setItem(storeKey+'.host',cloud)
+ localStorage.removeItem(storeKey+'.session');sessionStorage.removeItem(storeKey+'.session')
+ const storage=$('remember').checked?localStorage:sessionStorage
+ storage.setItem(storeKey+'.session',session)
+ }
+ let [state,templates]=await Promise.all([api({op:'status'}),api({op:'templates'})])
+ T=templates;versions=state.versions;records=state.records;logs=state.log;mailFrom=state.sender
+ put('fromAddress','From '+mailFrom);$('verifyMail').disabled=false;$('selfTest').disabled=false
+ render();update();$('gate').hidden=true;document.querySelector('main').hidden=false;document.querySelector('header').hidden=false
+ }catch(err){put('progress',err.message);session=''}
+ finally{$('connect').disabled=false}
+}
+$('gateform').onsubmit=event=>{event.preventDefault();enter()}
+$('endpoint').value=localStorage.getItem(storeKey+'.host')||''
+session=localStorage.getItem(storeKey+'.session')||sessionStorage.getItem(storeKey+'.session')||''
+if(session&&$('endpoint').value)enter(true)
+</script><!--Copyright 2013 The Carlito Project Authors (https://github.com/googlefonts/carlito), with Reserved Font Name "Carlito"
+
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+--></html>
